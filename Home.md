@@ -5,7 +5,7 @@
 Para realizar el despliegue del Sistema de Conversión Cloud solo se deben realizar los siguientes pasos:
 - Clona el repositorio en tu máquina local.
 - Abre la terminal y navega hasta la carpeta del proyecto.
-- Ejecuta el comando: **docker compose -f "docker-compose.yml" up -d --build**
+- Ejecuta el comando: **docker-compose up --build**
 
 ## Archivos Postman
 
