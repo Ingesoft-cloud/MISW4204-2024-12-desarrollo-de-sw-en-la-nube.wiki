@@ -2,13 +2,6 @@
 
 # Entrega N° 2
 
-## Despliegue basado en la nube pública - máquinas virtuales (instancias) utilizando Compute Engine de GCP
-
-Para realizar el despliegue del Sistema de Conversión Cloud solo se deben realizar los siguientes pasos:
-- Clona el repositorio en tu máquina local.
-- Abre la terminal y navega hasta la carpeta del proyecto.
-- Ejecuta el comando: **docker-compose up --build**
-
 ## Sustentación del proyecto
 - [Enlace de la sustentación realizada por Teams](https://uniandes.sharepoint.com/:v:/s/Ciclo2-MvilesydesarrolloenlaNube/EaJ7xjiMBAlAhWWLWrzJ6DsB-e-nQfZPGbXYFPetijV-og?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=GI8rbD)
 
