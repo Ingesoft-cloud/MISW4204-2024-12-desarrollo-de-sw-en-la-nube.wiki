@@ -9,11 +9,6 @@ Para realizar el despliegue del Sistema de Conversión Cloud solo se deben reali
 - Abre la terminal y navega hasta la carpeta del proyecto.
 - Ejecuta el comando: **docker-compose up --build**
 
-## Archivos Postman
-
-- [Collection]()
-- [Environment](https://github.com/BrayanRGarciaM2/MISW4204-2024-12-desarrollo-de-sw-en-la-nube/blob/main/MISW4204-environment.json)
-
 ## Sustentación del proyecto
 - [Enlace de la sustentación realizada por Teams]()
 
