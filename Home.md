@@ -13,8 +13,8 @@ Para realizar el despliegue del Sistema de Conversión Cloud solo se deben reali
 - [Enlace de la sustentación realizada por Teams]()
 
 ## Documentación de Arquitectura y Análisis de Capacidad
-- 
-- 
+- [E2-G20-Arquitectura de la aplicación.pdf](https://github.com/BrayanRGarciaM2/MISW4204-2024-12-desarrollo-de-sw-en-la-nube/files/15060716/E2-G20-Arquitectura.de.la.aplicacion.pdf)
+- [E2-G20-Plan de análisis de capacidad.docx.pdf](https://github.com/BrayanRGarciaM2/MISW4204-2024-12-desarrollo-de-sw-en-la-nube/files/15060721/E2-G20-Plan.de.analisis.de.capacidad.docx.pdf)
 
 ***
 
