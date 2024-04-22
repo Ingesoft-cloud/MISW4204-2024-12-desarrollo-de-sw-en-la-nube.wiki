@@ -1,5 +1,30 @@
 # Sistema Conversión Cloud
 
+# Entrega N° 2
+
+## Despliegue basado en la nube pública - máquinas virtuales (instancias) utilizando Compute Engine de GCP
+
+Para realizar el despliegue del Sistema de Conversión Cloud solo se deben realizar los siguientes pasos:
+- Clona el repositorio en tu máquina local.
+- Abre la terminal y navega hasta la carpeta del proyecto.
+- Ejecuta el comando: **docker-compose up --build**
+
+## Archivos Postman
+
+- [Collection]()
+- [Environment](https://github.com/BrayanRGarciaM2/MISW4204-2024-12-desarrollo-de-sw-en-la-nube/blob/main/MISW4204-environment.json)
+
+## Sustentación del proyecto
+- [Enlace de la sustentación realizada por Teams]()
+
+## Documentación de Arquitectura y Análisis de Capacidad
+- 
+- 
+
+***
+
+# Entrega N° 1
+
 ## Despliegue de la aplicación usando docker
 
 Para realizar el despliegue del Sistema de Conversión Cloud solo se deben realizar los siguientes pasos:
