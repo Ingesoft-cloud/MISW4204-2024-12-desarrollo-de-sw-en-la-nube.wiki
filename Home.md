@@ -3,7 +3,7 @@
 # Entrega N° 4
 
 ## Sustentación del proyecto
-- [Enlace de la sustentación realizada por Teams]()
+- [Enlace de la sustentación realizada por Teams](https://uniandes.sharepoint.com/:v:/s/Ciclo2-MvilesydesarrolloenlaNube/EcLdmRoPPRVLj5wNMdbEBSUBGL1C-69kQzLHJAM61SvEAA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=H5F19o)
 
 ## Documentación de Arquitectura y Análisis de Capacidad
 - [E4-G20-Arquitectura de la aplicación.pdf](https://github.com/BrayanRGarciaM2/MISW4204-2024-12-desarrollo-de-sw-en-la-nube/files/15290329/E4-G20-Arquitectura.de.la.aplicacion.pdf)
