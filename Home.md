@@ -6,8 +6,9 @@
 - [Enlace de la sustentación realizada por Teams]()
 
 ## Documentación de Arquitectura y Análisis de Capacidad
-- 
-- 
+- [E4-G20-Arquitectura de la aplicación.pdf](https://github.com/BrayanRGarciaM2/MISW4204-2024-12-desarrollo-de-sw-en-la-nube/files/15290329/E4-G20-Arquitectura.de.la.aplicacion.pdf)
+- [E4-G20-Plan de análisis de capacidad.pdf](https://github.com/BrayanRGarciaM2/MISW4204-2024-12-desarrollo-de-sw-en-la-nube/files/15290334/E4-G20-Plan.de.analisis.de.capacidad.pdf)
+
 
 ***
 
