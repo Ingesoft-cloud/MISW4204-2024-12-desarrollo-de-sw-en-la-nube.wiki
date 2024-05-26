@@ -3,7 +3,7 @@
 # Entrega N° 5
 
 ## Sustentación del proyecto
-Debido a un pequeño contratiempo con el worker durante la grabación, se hizo una breve pausa para restablecer el servicio y llevar a cabo las pruebas sin problemas. En el vídeo se pueden observar las fechas en las que se llevaron a cabo las pruebas, y podemos confirmar que el contratiempo no duró más de 2 minutos.
+Debido a un pequeño contratiempo con el Cloud run worker(worker-app-test) durante la grabación, se hizo una breve pausa para restablecer el servicio y llevar a cabo las pruebas sin problemas. En el vídeo se pueden observar las fechas en las que se llevaron a cabo las pruebas, y podemos confirmar que el contratiempo no duró más de 2 minutos.
 
 Por este motivo, el vídeo se dividió en dos partes y se prolongó, ya que en el primer vídeo se intentó solucionar el problema sobre la marcha durante la presentación.
 
