@@ -3,7 +3,12 @@
 # Entrega N° 5
 
 ## Sustentación del proyecto
-- [Enlace de la sustentación realizada por Teams]()
+Debido a un pequeño contratiempo con el trabajador durante la grabación, se hizo una breve pausa para restablecer el servicio y llevar a cabo las pruebas sin problemas. En el vídeo se pueden observar las fechas en las que se llevaron a cabo las pruebas, y podemos confirmar que el contratiempo no duró más de 2 minutos.
+
+Por este motivo, el vídeo se dividió en dos partes y se prolongó, ya que en el primer vídeo se intentó solucionar el problema sobre la marcha durante la presentación.
+
+- [Enlace de la sustentación realizada por Teams - parte 1](https://uniandes.sharepoint.com/:v:/s/Ciclo2-MvilesydesarrolloenlaNube/EWznobdW3clJtRgpyc6ASDgB4EAhO0IZfF4Hfn72_ayJdg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=ywMyFB)
+- [Enlace de la sustentación realizada por Teams - parte 2](https://uniandes.sharepoint.com/:v:/s/Ciclo2-MvilesydesarrolloenlaNube/EUpTfMyN-8pBvAou6ZtAgN4B5Ef-Ivdit_LvVJUEvZNudw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=eJ3zuM)
 
 ## Documentación de Arquitectura y Análisis de Capacidad
 - [E5-G20-Arquitectura de la aplicación.pdf](https://github.com/Ingesoft-cloud/MISW4204-2024-12-desarrollo-de-sw-en-la-nube/files/15448263/E5-G20-Arquitectura.de.la.aplicacion.pdf) 
